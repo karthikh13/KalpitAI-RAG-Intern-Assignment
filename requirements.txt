@@ -1,0 +1,9 @@
+langchain>=0.0.280
+chromadb>=0.3.28
+sentence-transformers>=2.2.2
+transformers>=4.30.0
+torch>=1.13.0
+huggingface-hub>=0.14.1
+tqdm
+
+

@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Langchain / FAISS / Chroma vector database folders
+chroma_db/
+faiss_index/
+index_store/
+
+# Environment variables
+.env
+*.env
+
+# IDE project files (safe to ignore)
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
